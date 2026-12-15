@@ -1,15 +1,16 @@
 <img src="assets/glyph.svg" align="right" width="112" alt="a small revolving glyph that spells pranjal, with a floating braille loader at its center" />
 
-hi, i'm **pranjal**.
+Hi, I'm **Pranjal**.
 
-i build things — mostly backend: apis, scrapers, data plumbing.
-focused on tech and building, learning life and people.
+I build things, apis, scrapers, data plumbing.
+I'm mostly focused on tech, and trying to learn life and people.
 
-### beloved builds
+### My most beloved projects
 
-- [examdb.org](https://examdb.org) — indian entrance-exam dates, scraped and confidence-scored for freshness.
-- [lazyaria](https://github.com/Pranjal-SB/lazyaria) — the lazy download manager, built on aria2.
+- [examdb.org](https://examdb.org) - A (almost) complete database of entrance-exams, scraped and confidence-scored for freshness.
+- [lazyaria](https://github.com/Pranjal-SB/lazyaria) - the lazy download manager, built on aria2.
+- [cowbird](https://github.com/Pranjal-SB/cowbird) - A complete temp-mail toolkit.
 
-### elsewhere
+### Find me elsewhere
 
-[site](https://psbhatnagar.in) · [blog](https://psb.bearblog.dev) · [examdb.org](https://examdb.org) · [mail](mailto:psbhatnagar.in@gmail.com)
+[site](https://psbhatnagar.in) · [blog](https://psb.bearblog.dev) · [examdb.org](https://examdb.org) · [or mail me](mailto:psbhatnagar.in@gmail.com)
