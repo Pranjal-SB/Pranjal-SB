@@ -13,4 +13,4 @@ I'm mostly focused on tech, and trying to learn life and people.
 
 ### Find me elsewhere
 
-[site](https://psbhatnagar.in) · [blog](https://psb.bearblog.dev) · [examdb.org](https://examdb.org) · [or mail me](mailto:psbhatnagar.in@gmail.com)
+[Ma site](https://psbhatnagar.in) · [Ma blog](https://psb.bearblog.dev) · [examdb.org](https://examdb.org) · [mail me](mailto:psbhatnagar.in@gmail.com)
