@@ -1,4 +1,7 @@
-<img src="assets/glyph.svg" align="right" width="112" alt="a small revolving glyph that spells pranjal, with a floating braille loader at its center" />
+<picture align="right">
+  <source media="(prefers-color-scheme: dark)" srcset="https://glyph.psbhatnagar.workers.dev/dark.svg">
+  <img align="right" width="120" src="https://glyph.psbhatnagar.workers.dev/light.svg" alt="a small pixel loader animation">
+</picture>
 
 Hi, I'm **Pranjal**.
 
