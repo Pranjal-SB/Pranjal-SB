@@ -17,3 +17,10 @@ I'm mostly focused on tech, and trying to learn life and people.
 ### Find me elsewhere
 
 [Ma site](https://psbhatnagar.in) · [Ma blog](https://psb.bearblog.dev) · [examdb.org](https://examdb.org) · [mail me](mailto:psbhatnagar.in@gmail.com)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://glyph.psbhatnagar.workers.dev/footer-dark.svg">
+    <img src="https://glyph.psbhatnagar.workers.dev/footer-light.svg" width="330" alt="psbhatnagar.in">
+  </picture>
+</p>
